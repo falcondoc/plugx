@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 2026-12-10 19:02 UTC
+#DATE:- 2026-12-11 09:54 UTC
 # plugx3 hybrid + Zee from vzy/pastyx only (no Jio Zee)
 # Primary plugx2: 1106
 # Fallback Geo: 0
@@ -2682,7 +2682,7 @@ https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u
 
 #EXTINF:-1 tvg-id="9825959" tvg-name="ZEE Bharat" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f852d000d92b402e9693d41a1cd6528b/version/0" group-title="Entertainment",ZEE Bharat
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a3c2850dbf4c43329dfdb85c10d3660f:0bf541df36b2be2b79cf0282aff5be99
+#KODIPROP:inputstream.adaptive.license_key=c630d7da732e43879564860438ac1297:cb5495263a53f32c5264e722a0f3b9c1
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_BHARAT/dash/Zee_BHARAT.mpd
 
 #EXTINF:-1 tvg-id="655" group-title="News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18PunjabHaryana.png",News18 Punjab Haryana
@@ -2704,7 +2704,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zing/dash/Zing.mpd
 
 #EXTINF:-1 tvg-id="9825961" tvg-name="Zee Delhi NCR Haryana" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ce7d48501c344dbb9fbcbd227a9fc6c7/version/0" group-title="Entertainment",Zee Delhi NCR Haryana
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7623163ac87491cbde2a518963d9bc1:a865ecdcea50d4e463c027a4b2deda87
+#KODIPROP:inputstream.adaptive.license_key=fde561c7e6da464db289d277d85e381b:0dc0f827d3c670b7bd397e71c330b805
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_NCR/dash/ZEE_NCR.mpd
 
 #EXTINF:-1 tvg-id="768" group-title="News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jan_TV.png",Jan TV
@@ -4273,7 +4273,7 @@ https://nw18live.cdn.jio.com/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/index.m3u8?__hd
 
 #EXTINF:-1 tvg-id="9825964" tvg-name="Zee Business" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/0eee91d012274ebd863d40ddfb7e497d/version/0" group-title="Entertainment",Zee Business
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6cf547ddf9914f7e9ff265433c56135d:9047a92ac0ab0fe58e4300b29b4b6c49
+#KODIPROP:inputstream.adaptive.license_key=45e196ab7de3465d950c924d3500a7eb:ee49fd1682afb9d32e822e82ac55b205
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Business/dash/Zee_Business.mpd
 
 #EXTINF:-1 tvg-id="1907" group-title="Business News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ET_Now_Swadesh.png",ET Now Swadesh
